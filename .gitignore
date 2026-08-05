@@ -1,0 +1,7 @@
+.env
+node_modules/
+.ds_store
+tasks.db*
+*.log
+dist/
+.next/
